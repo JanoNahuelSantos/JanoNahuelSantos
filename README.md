@@ -1,27 +1,28 @@
 # Hi 👋 I'm Jano Santos
 
 🎓 Programming student at UTN  
-💻 Interested in backend development and cybersecurity  
-🐍 Currently learning Python and object-oriented programming  
+💻 Backend developer focused on APIs and real-world systems  
+🔐 Interested in cybersecurity 
 
 ---
 
 ## 🛠 Technologies
 
-- Python
-- C#
-- Git
-- Object-Oriented Programming
+- Python (Flask)
+- C# (.NET)
+- REST APIs
+- Git & GitHub
 
 ---
 
 ## 📂 Projects
 
+- API for Experiment Management (Flask REST API)
 - Video Game Store System (Python OOP)
 
 ---
 
 ## 📫 Contact
 
-- LinkedIn
-- Email
+- LinkedIn: https://www.linkedin.com/in/jano-nahuel-santos-795458356/
+- Email: janonahuelsantos@gmail.com
